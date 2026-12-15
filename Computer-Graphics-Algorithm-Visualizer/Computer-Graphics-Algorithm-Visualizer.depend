@@ -1,0 +1,40 @@
+# depslib dependency file v1.0
+1797339160 source:d:\new folder\computer-graphics-algorithm-visualizer\computer-graphics-algorithm-visualizer\main.cpp
+	<GL/freeglut.h>
+	"MainEngine.h"
+
+1763319516 c:\windows\libs\freeglut\include\gl\freeglut.h
+	"freeglut_std.h"
+	"freeglut_ext.h"
+
+1763319516 c:\windows\libs\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1763319516 c:\windows\libs\freeglut\include\gl\freeglut_ext.h
+	<stdarg.h>
+	"freeglut_ucall.h"
+
+1763319516 c:\windows\libs\freeglut\include\gl\freeglut_ucall.h
+	<stdarg.h>
+	<stdlib.h>
+
+1797339158 d:\new folder\computer-graphics-algorithm-visualizer\computer-graphics-algorithm-visualizer\mainengine.h
+	<vector>
+	<string>
+
+1797339158 source:d:\new folder\computer-graphics-algorithm-visualizer\computer-graphics-algorithm-visualizer\mainengine.cpp
+	"MainEngine.h"
+	<GL/freeglut.h>
+	"Lines.h"
+	"Circle.h"
+	"TextUI.h"
+	"Scene.h"
+
