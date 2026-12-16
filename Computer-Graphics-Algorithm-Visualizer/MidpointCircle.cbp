@@ -2,12 +2,12 @@
 <CodeBlocks_project_file>
 	<FileVersion major="1" minor="6" />
 	<Project>
-		<Option title="Computer-Graphics-Algorithm-Visualizer" />
+		<Option title="MidpointCircle" />
 		<Option pch_mode="2" />
 		<Option compiler="gcc" />
 		<Build>
 			<Target title="Debug">
-				<Option output="bin/Debug/Computer-Graphics-Algorithm-Visualizer" prefix_auto="1" extension_auto="1" />
+				<Option output="bin/Debug/MidpointCircle" prefix_auto="1" extension_auto="1" />
 				<Option object_output="obj/Debug/" />
 				<Option type="1" />
 				<Option compiler="gcc" />
@@ -16,7 +16,7 @@
 				</Compiler>
 			</Target>
 			<Target title="Release">
-				<Option output="bin/Release/Computer-Graphics-Algorithm-Visualizer" prefix_auto="1" extension_auto="1" />
+				<Option output="bin/Release/MidpointCircle" prefix_auto="1" extension_auto="1" />
 				<Option object_output="obj/Release/" />
 				<Option type="1" />
 				<Option compiler="gcc" />
@@ -31,7 +31,27 @@
 		<Compiler>
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
+			<Add directory="D:/CG_Labs/Libraries/freeglut/include" />
 		</Compiler>
+		<Linker>
+			<Add library="D:/CG_Labs/Libraries/freeglut/lib/x64/libfreeglut.dll.a" />
+			<Add library="opengl32" />
+			<Add library="glu32" />
+			<Add library="winmm" />
+			<Add library="gdi32" />
+		</Linker>
+		<Unit filename="Lines.cpp" />
+		<Unit filename="Lines.h" />
+		<Unit filename="MainEngine.cpp" />
+		<Unit filename="MainEngine.h" />
+		<Unit filename="Scene.cpp" />
+		<Unit filename="Scene.h" />
+		<Unit filename="TextUI.cpp" />
+		<Unit filename="TextUI.h" />
+		<Unit filename="circle.cpp" />
+		<Unit filename="circle.h">
+			<Option target="&lt;{~None~}&gt;" />
+		</Unit>
 		<Unit filename="main.cpp" />
 		<Extensions>
 			<lib_finder disable_auto="1" />

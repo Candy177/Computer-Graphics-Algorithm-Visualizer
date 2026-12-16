@@ -11,9 +11,9 @@
 //  standalone using placeholder data (so Person 1 can test alone).
 // =====================================================================
 #define HAVE_LINES    // Lines.h / Lines.cpp   (Person 2)
-//#define HAVE_CIRCLE   // Circle.h / Circle.cpp (Person 3)
-//#define HAVE_TEXTUI   // TextUI.h / TextUI.cpp (Person 3)
-//#define HAVE_SCENE    // Scene.h / Scene.cpp   (Person 4)
+#define HAVE_CIRCLE   // Circle.h / Circle.cpp (Person 3)
+#define HAVE_TEXTUI   // TextUI.h / TextUI.cpp (Person 3)
+#define HAVE_SCENE    // Scene.h / Scene.cpp   (Person 4)
 
 // The ONE shared struct (defined only here, as the project plan requires).
 struct PixelStep {
