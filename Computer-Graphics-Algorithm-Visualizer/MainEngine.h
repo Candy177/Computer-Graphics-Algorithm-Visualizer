@@ -10,7 +10,7 @@
 //  Code::Blocks project. With all of them commented, the program runs
 //  standalone using placeholder data (so Person 1 can test alone).
 // =====================================================================
-//#define HAVE_LINES    // Lines.h / Lines.cpp   (Person 2)
+#define HAVE_LINES    // Lines.h / Lines.cpp   (Person 2)
 //#define HAVE_CIRCLE   // Circle.h / Circle.cpp (Person 3)
 //#define HAVE_TEXTUI   // TextUI.h / TextUI.cpp (Person 3)
 //#define HAVE_SCENE    // Scene.h / Scene.cpp   (Person 4)

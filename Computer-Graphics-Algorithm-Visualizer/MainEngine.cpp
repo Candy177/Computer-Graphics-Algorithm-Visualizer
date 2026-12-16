@@ -4,6 +4,8 @@
 // ---- Teammates' interfaces (exactly the names fixed in the project plan) --
 #ifdef HAVE_LINES
   #include "Lines.h"    // bresenhamLine(x1,y1,x2,y2), ddaLine(x1,y1,x2,y2)
+  #include "Matrix3.h"  // rotateLinePoints(...)
+
 #endif
 #ifdef HAVE_CIRCLE
   #include "Circle.h"   // midpointCircle(cx,cy,r)
@@ -280,6 +282,23 @@ void keyboardCallback(unsigned char key, int x, int y) {
 
         // Q/E (Person 2, rotation) and Z/X (Person 4, zoom) are intentionally
         // NOT consumed here; connect them when those modules arrive.
+#ifdef HAVE_LINES
+// Person 2: rotate the line around its centre (manual 3x3 matrix)
+case 'q':
+case 'Q':
+    rotateLinePoints(g_x1, g_y1, g_x2, g_y2, -15);
+    if (g_activeAlgorithm != AlgorithmType::MIDPOINT_CIRCLE) recomputeSteps();
+    break;
+
+case 'e':
+case 'E':
+    rotateLinePoints(g_x1, g_y1, g_x2, g_y2, 15);
+    if (g_activeAlgorithm != AlgorithmType::MIDPOINT_CIRCLE) recomputeSteps();
+    break;
+#endif
+
+        // Z/X (Person 4, zoom) are intentionally NOT consumed here;
+        // connect them when that module arrives.
         default:
             break;
     }
