@@ -6,6 +6,7 @@
 
 #ifdef HAVE_LINES
 #include "Lines.h"
+#include "Matrix3.h"
 #endif
 
 #ifdef HAVE_CIRCLE
