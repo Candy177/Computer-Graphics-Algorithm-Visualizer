@@ -597,7 +597,15 @@ void keyboardCallback(unsigned char key, int x, int y)
         case '3':
             setAlgorithm(AlgorithmType::MIDPOINT_CIRCLE);
             break;
-
+        case 'q':
+        case 'e':
+            if (g_activeAlgorithm != AlgorithmType::MIDPOINT_CIRCLE)
+            {
+                int x1 = g_x1, y1 = g_y1, x2 = g_x2, y2 = g_y2;
+                rotateLinePoints(x1, y1, x2, y2, key == 'q' ? 15.0f : -15.0f);
+                setLinePoints(x1, y1, x2, y2);
+            }
+            break;
         case 'z':
         case 'x':
         case 'i':
