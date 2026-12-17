@@ -31,27 +31,34 @@
 		<Compiler>
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
-			<Add directory="D:/CG_Labs/Libraries/freeglut/include" />
+			<Add directory="C:/Windows/libs/freeglut/include" />
+			<Add directory="C:/Windows/libs/freeglut/lib/x64" />
 		</Compiler>
 		<Linker>
-			<Add library="D:/CG_Labs/Libraries/freeglut/lib/x64/libfreeglut.dll.a" />
-			<Add library="opengl32" />
+			<Add library="freeglut" />
 			<Add library="glu32" />
-			<Add library="winmm" />
+			<Add library="opengl32" />
 			<Add library="gdi32" />
+			<Add library="winmm" />
+			<Add directory="C:/Windows/libs/freeglut/lib/x64" />
 		</Linker>
+		<Unit filename="Computer-Graphics-Algorithm-Visualizer.depend" />
+		<Unit filename="Computer-Graphics-Algorithm-Visualizer.layout" />
 		<Unit filename="Lines.cpp" />
 		<Unit filename="Lines.h" />
 		<Unit filename="MainEngine.cpp" />
 		<Unit filename="MainEngine.h" />
+		<Unit filename="Matrix3.cpp" />
+		<Unit filename="Matrix3.h" />
+		<Unit filename="MidpointCircle.cbp" />
+		<Unit filename="MidpointCircle.depend" />
+		<Unit filename="MidpointCircle.layout" />
 		<Unit filename="Scene.cpp" />
 		<Unit filename="Scene.h" />
 		<Unit filename="TextUI.cpp" />
 		<Unit filename="TextUI.h" />
 		<Unit filename="circle.cpp" />
-		<Unit filename="circle.h">
-			<Option target="&lt;{~None~}&gt;" />
-		</Unit>
+		<Unit filename="circle.h" />
 		<Unit filename="main.cpp" />
 		<Extensions>
 			<lib_finder disable_auto="1" />

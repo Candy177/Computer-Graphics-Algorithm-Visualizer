@@ -112,12 +112,13 @@
 	<GL/freeglut.h>
 	"MainEngine.h"
 
-1797459699 source:d:\programming files\computer-graphics-algorithm-visualizer\computer-graphics-algorithm-visualizer\mainengine.cpp
+1797516069 source:d:\programming files\computer-graphics-algorithm-visualizer\computer-graphics-algorithm-visualizer\mainengine.cpp
 	"MainEngine.h"
 	<GL/freeglut.h>
 	<cmath>
 	<cstdlib>
 	"Lines.h"
+	"Matrix3.h"
 	"Circle.h"
 	"TextUI.h"
 	"Scene.h"
@@ -134,11 +135,44 @@
 	<cmath>
 	<algorithm>
 
-1797451186 source:d:\programming files\computer-graphics-algorithm-visualizer\computer-graphics-algorithm-visualizer\textui.cpp
+1797508009 source:d:\programming files\computer-graphics-algorithm-visualizer\computer-graphics-algorithm-visualizer\textui.cpp
 	"TextUI.h"
 	<GL/freeglut.h>
 	<string>
 	<sstream>
 	<iomanip>
 	<algorithm>
+
+1763319516 c:\windows\libs\freeglut\include\gl\freeglut.h
+	"freeglut_std.h"
+	"freeglut_ext.h"
+
+1763319516 c:\windows\libs\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1763319516 c:\windows\libs\freeglut\include\gl\freeglut_ext.h
+	<stdarg.h>
+	"freeglut_ucall.h"
+
+1763319516 c:\windows\libs\freeglut\include\gl\freeglut_ucall.h
+	<stdarg.h>
+	<stdlib.h>
+
+1797462670 d:\programming files\computer-graphics-algorithm-visualizer\computer-graphics-algorithm-visualizer\matrix3.h
+
+1797369950 source:d:\programming files\computer-graphics-algorithm-visualizer\computer-graphics-algorithm-visualizer\circletest.cpp
+	"Circle.h"
+	<iostream>
+
+1797462670 source:d:\programming files\computer-graphics-algorithm-visualizer\computer-graphics-algorithm-visualizer\matrix3.cpp
+	"Matrix3.h"
+	<cmath>
 

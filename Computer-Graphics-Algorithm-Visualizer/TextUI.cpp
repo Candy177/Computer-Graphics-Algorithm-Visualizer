@@ -115,9 +115,10 @@ void textUIDraw()
     }
 
     // Display up to 8 steps
-    int count = min((int)g_steps.size(), 8);
+    int first = max(0, g_currentStep - 7);
+    int last = min((int)g_steps.size(), first + 8);
 
-    for (int i = 0; i < count; i++)
+    for (int i = first; i < last; i++)
     {
         const PixelStep& step = g_steps[i];
 
